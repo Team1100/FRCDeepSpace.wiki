@@ -1,2 +1,0 @@
-# FRCDeepSpace wiki
-## [Brainstorming]
