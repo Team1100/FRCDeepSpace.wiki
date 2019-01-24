@@ -9,7 +9,9 @@ DefaultElevator (manual control)
 7 Auto-Specific Points for the Elevator: (AutoRocketHatchL1/2/3; AutoRocketCargoL1/2/3; FullCollapse)
 
 2+ Limit Switches
+
 2 motors
+
 1 additional motor for climbing is possible
 ## Claw
 Open (holding hatch and dumping ball)
