@@ -1,9 +1,14 @@
 
 This section lists out the uses of each button on the controllers. These will align with the button commands defined in the use case section above and a few extra simple command buttons.
 
-Joystick (for driving related commands) - 2 buttons available
+Joystick (for driving related commands) - 4 inputs available
 
-XBOX (for non-driving related commands) - 14 buttons available
+1. Left Joystick Axis
+1. Left Trigger
+1. Right Joystick Axis
+1. Right Trigger
+
+XBOX (for non-driving related commands) - 16 inputs available
 
 1. X-Button
 1. Y-Button
