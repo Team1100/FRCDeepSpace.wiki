@@ -27,3 +27,6 @@ Powered by 1 or 2 solenoids
 * 2 motors to control rollers
 * 1 possible additional motor for winch for climbing
 * 1 pressure sensor or beam break sensor
+
+# Use Cases
+![Use Cases](https://raw.githubusercontent.com/Team1100/FRCDeepSpace/master/doc/images/Use_Case.JPG)
