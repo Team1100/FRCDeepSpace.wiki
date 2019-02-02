@@ -3,6 +3,8 @@
 1. Claw
 1. BallIntake
 
+![Subsystem Diagram](https://github.com/Team1100/FRCDeepSpace/blob/master/doc/images/Subsystem_Diagram_1.JPG)
+
 # Commands and Resources
 ## Elevator
 * DefaultElevator (manual control)
@@ -11,6 +13,9 @@
 * 2+ Limit Switches
 * 2 motors
 * 1 additional motor for climbing is possible
+
+![Elevator Diagram](https://github.com/Team1100/FRCDeepSpace/blob/master/doc/images/WhiteboardOfElevator.jpg)
+
 ## Claw
 * Open (holding hatch and dumping ball)
 * Close (holding cargo and no hatch)
