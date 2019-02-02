@@ -28,7 +28,8 @@ XBOX (for non-driving related commands) - 16 inputs available
 1. Start Button
 
 
-List of What Commands go to What Input:
+**List of What Commands go to What Input:**
+
 **Picking Up Cargo Manual:**
 1. 1 Button to Lower the Intake & Spin the Rollers In
 1. 1 Button to Raise the Intake, Spin the Rollers and Stop the Rollers
