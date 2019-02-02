@@ -40,3 +40,11 @@ Powered by 1 or 2 solenoids
 
 # Use Cases
 ![Use Cases](https://raw.githubusercontent.com/Team1100/FRCDeepSpace/master/doc/images/Use_Case.JPG)
+
+# Controllers
+This section is to list out the uses of each button on the controllers. These will align with the button commands defined in the use case section above and a few extra simple command buttons.
+
+1. Joystick (for driving related commands) - 2 buttons available
+
+1. XBOX (for non-driving related commands) - 14 buttons available
+
