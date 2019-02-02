@@ -14,6 +14,7 @@
 ## Claw
 * Open (holding hatch and dumping ball)
 * Close (holding cargo and no hatch)
+![Claw](https://raw.githubusercontent.com/Team1100/FRCDeepSpace/master/doc/images/Claw.JPG)
 
 Powered by 1 or 2 solenoids
 ## BallIntake
@@ -22,6 +23,7 @@ Powered by 1 or 2 solenoids
 * PushBallOut
 * PullBallIn
 * LiftRobot
+![Ball Intake](https://github.com/Team1100/FRCDeepSpace/blob/master/doc/images/Ball_Intake_Motor.JPG)
 
 * 1 motor to rotate intake
 * 2 motors to control rollers
