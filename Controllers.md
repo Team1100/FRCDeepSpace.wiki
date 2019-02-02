@@ -28,7 +28,19 @@ This section lists out the uses of each button on the controllers. These will al
 1. Start Button
 
 
-**List of What Commands go to What Input:**
+**List of Commands We Need**
+1. 1 Button to Lower the Intake & Spin the Rollers In
+1. 1 Button to Raise the Intake, Spin the Rollers and Stop the Rollers
+1. 2 Joysticks for Tank Drive
+1. 1 Button to Open Claw, Align w/ Tape Using Camera,  & Close Claw to Capture Hatch
+1. 1 Button to Raise Elevator to Level 1 & Align w/ Tape Using Camera
+1. 3 Buttons to Raise Elevator to Appropriate Height (L1, L2, & L3)
+1. 1 Button to Open Claw and Push Ball Out
+1. 1 Button to Collapse Elevator
+1. 1 Button to Push the Hatch forward, Close the Claw, & Pull the Claw Back
+
+
+**List of What Commands go to What Method:**
 
 **Picking Up Cargo Manual:**
 1. 1 Button to Lower the Intake & Spin the Rollers In
