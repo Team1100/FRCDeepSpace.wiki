@@ -28,3 +28,25 @@ XBOX (for non-driving related commands) - 16 inputs available
 1. Start Button
 
 
+List of What Commands go to What Input:
+**Picking Up Cargo Manual:**
+1 Button to Lower the Intake & Spin the Rollers In
+1 Button to Raise the Intake, Spin the Rollers and Stop the Rollers
+
+**Driving**
+Tank Drive
+
+**Picking Up Hatch Manual:**
+1 Button to Open Claw, Align w/ Tape Using Camera,  & Close Claw to Capture Hatch
+
+**Store & Score Cargo:**
+1 Button to Raise Elevator to Level 1 & Align w/ Tape Using Camera
+3 Buttons to Raise Elevator to Appropriate Height (L1, L2, & L3)
+1 Button to Open Claw and Push Ball Out
+1 Button to Collapse Elevator
+
+**Store the Hatch Manual:**
+1 Button to Raise Elevator to Level 1 & Align w/ Tape Using Camera
+3 Buttons to Raise Elevator to Appropriate Height (L1, L2, & L3)
+1 Button to Push the Hatch forward, Close the Claw, & Pull the Claw Back
+1 Button to Collapse Elevator
