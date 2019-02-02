@@ -48,3 +48,4 @@ This section is to list out the uses of each button on the controllers. These wi
 
 1. XBOX (for non-driving related commands) - 14 buttons available
 
+For more information on controllers see [Controller Page](https://github.com/Team1100/FRCDeepSpace/wiki/Controllers)
