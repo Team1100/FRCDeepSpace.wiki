@@ -3,10 +3,10 @@ This section lists out the uses of each button on the controllers. These will al
 
 **Joystick (for driving related commands) - 4 inputs available**
 
-1. Left Joystick Axis
-1. Left Trigger
-1. Right Joystick Axis
-1. Right Trigger
+1. Left Joystick Axis - 2 Joysticks for Tank Drive
+1. Left Trigger - 1 Button to Align w/ Tape using Camera
+1. Right Joystick Axis - 2 Joysticks for Tank Drive
+1. Right Trigger - 1 Button to Open Claw, Align w/ Tape Using Camera,  & Close Claw to Capture Hatch
 
 **XBOX (for non-driving related commands) - 16 inputs available**
 
@@ -32,9 +32,9 @@ This section lists out the uses of each button on the controllers. These will al
 1. 1 Button to Lower the Intake & Spin the Rollers In & Stop
 1. 1 Button to Spit Out Rollers
 1. 1 Button to Raise the Intake, Spin the Rollers and Stop the Rollers
-1. 2 Joysticks for Tank Drive
+1. 2 Joysticks for Tank Drive *
 1. 1 Button to Open Claw, Align w/ Tape Using Camera,  & Close Claw to Capture Hatch
-1. 1 Button to Align 2/ Tape using Camera
+1. 1 Button to Align w/ Tape using Camera *
 1. 1 Button to Raise Elevator to Level 1 & Align w/ Tape Using Camera
 1. 3 Buttons to Raise Elevator to Appropriate Height (L1, L2, & L3)
 1. 1 Button to Open Claw and Push Ball Out
