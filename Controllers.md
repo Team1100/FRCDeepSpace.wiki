@@ -5,21 +5,21 @@ Joystick (for driving related commands) - 2 buttons available
 
 XBOX (for non-driving related commands) - 14 buttons available
 
-X-Button
-Y-Button
-A-Button
-B-Button
-Left Trigger
-Left Bumper
-Right Trigger
-Right Bumper
-Left Axis Stick
-Right Axis Stick
-Left on D-Pad
-Right on D-Pad
-Down on D-Pad
-Up on D-Pad
-Back Button
-Start Button
+1. X-Button
+1. Y-Button
+1. A-Button
+1. B-Button
+1. Left Trigger
+1. Left Bumper
+1. Right Trigger
+1. Right Bumper
+1. Left Axis Stick
+1. Right Axis Stick
+1. Left on D-Pad
+1. Right on D-Pad
+1. Down on D-Pad
+1. Up on D-Pad
+1. Back Button
+1. Start Button
 
 
