@@ -20,7 +20,7 @@
 * Open (holding hatch and dumping ball)
 * Close (holding cargo and no hatch)
 
-Powered by 1 or 2 solenoids
+Powered by 2 solenoids
 
 ![Claw](https://raw.githubusercontent.com/Team1100/FRCDeepSpace/master/doc/images/Claw.JPG)
 
