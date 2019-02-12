@@ -8,6 +8,7 @@ This section lists out the uses of each button on the controllers. These will al
 1. Right Joystick Axis - 2 Joysticks for Tank Drive
 1. Right Trigger - 1 Button to Open Claw, Align w/ Tape Using Camera,  & Close Claw to Capture Hatch
 1. Right Trigger B Button - 180 PID Turn
+1. Left and Right - Button to switch left and right joysticks (Due to random unknown error that switches left and right joysticks)
 
 **XBOX (for non-driving related commands) - 16 inputs available**
 
