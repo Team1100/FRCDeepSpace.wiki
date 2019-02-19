@@ -1,9 +1,9 @@
 ### Xbox R Joystick = Intake Up/Down
 ### Xbox L Joystick = Elevator Up/Down
-### Xbox.getButtonY().whenPressed(new PIDElevatorL3());
 ### xbox.getButtonB().whenPressed(new ElevatorBottom());
 ### xbox.getButtonA().whenPressed(new PIDElevatorL1());
 ### xbox.getButtonX().whenPressed(new PIDElevatorL2());
+### Xbox.getButtonY().whenPressed(new PIDElevatorL3());
 ### xbox.getButtonRightBumper().whenPressed(new RollersIn());
 ### xbox.getButtonLeftBumper().whenPressed(new PushBallOut());
 ### xbox.getDPad().getRight().whenPressed(new KickCargo());
