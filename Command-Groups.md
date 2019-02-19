@@ -23,12 +23,7 @@
 5. Pistons Close/Pull Claw Back
 6. Collapse Elevator
 
-### Get Hatch from HPS
+### Get Hatch/Cargo from HPS
 1. Drive while aligning/Center Gantry/Open Claw
 2. Close Claw
-3. Back up
-
-### Get Cargo from HPS
-1. Drive while aligning/Center Gantry/Open Claw
-2. Wait until sensor is activated/Close Claw
 3. Back up
