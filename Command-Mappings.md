@@ -23,8 +23,12 @@ All are on SmartDashboard
 ### Right Drive - Right Joystick Axis
 ### Rollers In - Xbox Button A
 ### Rollers Out - Xbox Button B
+### Close Claw When Sensed - Xbox Button X
+### Pick Up Hatch HPS - Xbox Button Y
 ### Open Claw - Left D-Pad
 ### Close Claw - Right D-Pad
+### Intake Up - Up D-Pad
+### Intake Down - Down D-Pad
 ### Push Claw Forward - Xbox Left Bumper
 ### Pull Claw Back - Xbox Right Bumper
 ### Switch Sides for Joysticks - Left/Right Button 8
