@@ -1,6 +1,12 @@
 = FRCDeepSpace wiki =
+== Introduction ==
+Welcome to the FRCDeepSpace wiki.
+
 == Brainstorming ==
 [[Brainstorming]]
- 
- 
+
+== Controllers ==
 [[Controllers]]
+
+== Testing ==
+[[Testing]]
