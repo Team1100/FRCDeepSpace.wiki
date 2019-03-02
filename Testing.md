@@ -1,10 +1,10 @@
 # Introduction
 # Robot Command Test Matrix
 1. Uncategorized
-2. SwitchSides
-2. TestingMode
-2. ToggleCommand
-2. Wait
+   2. SwitchSides
+   2. TestingMode
+   2. ToggleCommand
+   2. Wait
 1. Auto
 1. Claw
 1. Drive
