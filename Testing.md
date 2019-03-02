@@ -2,7 +2,6 @@
 # Robot Command Test Matrix
 1. Uncategorized
     1. SwitchSides
-    1. TestingMode
     1. ToggleCommand
     1. Wait
 1. Auto
@@ -12,7 +11,6 @@
     1. Middle_RightRocket_2Hatch
     1. PathReader
     1. Right_RightRocket_2Hatches
-    1. TestAutoPathCommand
 
 1. Claw
     1. AcquireBallFromIntake
@@ -56,7 +54,6 @@
     1. GantryRightLimit
     1. MoveGantryToCenter
     1. MoveToSetpoint
-    1. PIDGantry
 
 1. Intake
     1. AcquireBall
