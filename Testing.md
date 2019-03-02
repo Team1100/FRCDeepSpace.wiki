@@ -1,5 +1,6 @@
 # Introduction
 # Robot Command Test Matrix
+## Untested
 1. Uncategorized
     1. SwitchSides
     1. ToggleCommand
@@ -17,7 +18,11 @@
     1. ClawAcquireBall
     1. CloseClaw
     1. CloseClawWhenSensed
+    1. CloseOnBall
+    1. DeployHatch
+    1. LaunchBall
     1. OpenClaw
+    1. PickupHatch
     1. PickupHatchHPS
     1. PickupHatchHPS_Vision
     1. PlaceHatch
@@ -93,6 +98,20 @@
     1. TestingStilts
 
 1. Vision
+    1. AlignGantry
     1. CenterRobot
     1. DriveWhileCentered
-    1. TranslateClawToCenter
+    1. lateClawToCenter
+
+## Tested
+1. Uncategorized
+1. Auto
+1. Claw
+1. Drive
+1. Elevator
+1. Gantry
+1. Intake
+1. Rollers
+1. Stilts
+1. Testing
+1. Vision
