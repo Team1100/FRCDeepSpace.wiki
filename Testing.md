@@ -1,5 +1,6 @@
 # Introduction
 # Robot Command Test Matrix
+When a command has been tested, please move it from the Untested section to the Tested section.
 ## Untested
 1. Uncategorized
     1. SwitchSides
