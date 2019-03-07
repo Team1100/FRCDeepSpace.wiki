@@ -69,7 +69,6 @@ When a command has been tested, please move it from the Untested section to the 
     1. StopIntake
 
 1. Rollers
-    1. DefaultRollers
     1. MoveBallToChute
     1. PushBallOut
     1. RollersIn
@@ -113,6 +112,7 @@ When a command has been tested, please move it from the Untested section to the 
 1. Intake
     1. DefaultIntake
 1. Rollers
+    1. DefaultRollers
 1. Stilts
 1. Testing
 1. Vision
