@@ -28,7 +28,6 @@ When a command has been tested, please move it from the Untested section to the 
     1. ScoreCargo
 
 1. Drive
-    1. DefaultDrive
     1. ChangeHeading
     1. MeasuredDrive
     1. TestLeftDrive
@@ -45,7 +44,6 @@ When a command has been tested, please move it from the Untested section to the 
 
 1. Gantry
     1. CenterGantry
-    1. DefaultGantry
     1. GantryLeftLimit
     1. GantryRightLimit
     1. MoveGantryToCenter
@@ -101,8 +99,10 @@ When a command has been tested, please move it from the Untested section to the 
     1. PullClawBack
     1. PushClawForward
 1. Drive
+    1. DefaultDrive
 1. Elevator
 1. Gantry
+    1. DefaultGantry
 1. Intake
     1. DefaultIntake
 1. Rollers
