@@ -17,18 +17,14 @@ When a command has been tested, please move it from the Untested section to the 
 1. Claw
     1. AcquireBallFromIntake
     1. ClawAcquireBall
-    1. CloseClaw
     1. CloseClawWhenSensed
     1. CloseOnBall
     1. DeployHatch
     1. LaunchBall
-    1. OpenClaw
     1. PickupHatch
     1. PickupHatchHPS
     1. PickupHatchHPS_Vision
     1. PlaceHatch
-    1. PullClawBack
-    1. PushClawForward
     1. ScoreCargo
 
 1. Drive
@@ -108,6 +104,10 @@ When a command has been tested, please move it from the Untested section to the 
 1. Uncategorized
 1. Auto
 1. Claw
+    1. CloseClaw
+    1. OpenClaw
+    1. PullClawBack
+    1. PushClawForward
 1. Drive
 1. Elevator
 1. Gantry
