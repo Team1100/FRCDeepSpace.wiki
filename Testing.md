@@ -61,7 +61,6 @@ When a command has been tested, please move it from the Untested section to the 
     1. AcquireBall
     1. ClimbWhileIntake
     1. ClimbingIntakeDown
-    1. DefaultIntake
     1. IncrementIntakePower
     1. IntakeCargo
     1. IntakeDown
@@ -112,6 +111,7 @@ When a command has been tested, please move it from the Untested section to the 
 1. Elevator
 1. Gantry
 1. Intake
+    1. DefaultIntake
 1. Rollers
 1. Stilts
 1. Testing
