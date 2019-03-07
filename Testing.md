@@ -28,17 +28,11 @@ When a command has been tested, please move it from the Untested section to the 
     1. ScoreCargo
 
 1. Drive
-    1. AcquireBallFromIntake
-    1. ClawAcquireBall
-    1. CloseClaw
-    1. CloseClawWhenSensed
-    1. OpenClaw
-    1. PickupHatchHPS
-    1. PickupHatchHPS_Vision
-    1. PlaceHatch
-    1. PullClawBack
-    1. PushClawForward
-    1. ScoreCargo
+    1. DefaultDrive
+    1. ChangeHeading
+    1. MeasuredDrive
+    1. TestLeftDrive
+    1. TestRightDrive
 
 1. Elevator
     1. DefaultElevator
