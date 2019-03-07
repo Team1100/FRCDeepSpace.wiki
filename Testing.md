@@ -43,10 +43,10 @@ When a command has been tested, please move it from the Untested section to the 
     1. PIDElevatorL3
 
 1. Gantry
-    1. CenterGantry
+    1. CenterGantry - does not work
     1. GantryLeftLimit
     1. GantryRightLimit
-    1. MoveGantryToCenter
+    1. MoveGantryToCenter - does not work
     1. MoveToSetpoint
 
 1. Intake
