@@ -2,6 +2,8 @@
 == Introduction ==
 Welcome to the FRCDeepSpace wiki.
 
+Controller and wiring documentation is here [https://github.com/Team1100/FRCDeepSpace/blob/master/doc/20190816DeepSpaceWiringAndControls.pdf https://github.com/Team1100/FRCDeepSpace/blob/master/doc/20190816DeepSpaceWiringAndControls.pdf]
+
 == Brainstorming ==
 [[Brainstorming]]
 
